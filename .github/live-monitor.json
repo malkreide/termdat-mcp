@@ -1,0 +1,8 @@
+{
+  "workflow": "live.yml",
+  "sources": [
+    "api.termdat.bk.admin.ch"
+  ],
+  "max_age_hours": 192,
+  "expected_cron": "17 5 * * 1"
+}
